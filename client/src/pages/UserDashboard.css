@@ -1,0 +1,226 @@
+/* User Dashboard tab layout styling */
+.user-dashboard-header {
+  border-bottom: 2px solid rgba(255, 255, 255, 0.15);
+  padding-bottom: 15px;
+  margin-bottom: 30px;
+}
+
+.user-dashboard-header .title-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.user-dashboard-header h1 {
+  color: white;
+  margin: 0;
+}
+
+.user-tab-navigation {
+  display: flex;
+  gap: 10px;
+}
+
+.user-tab-navigation .tab-btn {
+  background: rgba(255, 255, 255, 0.15);
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 20px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.user-tab-navigation .tab-btn:hover {
+  background: rgba(255, 255, 255, 0.3);
+  transform: translateY(-2px);
+}
+
+.user-tab-navigation .tab-btn.active {
+  background: white;
+  color: #764ba2;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+}
+
+/* User Badges */
+.ai-user-badge {
+  background: #ebf8ff;
+  border-left: 4px solid #3182ce;
+  color: #2b6cb0;
+  padding: 6px 12px;
+  font-size: 12px;
+  border-radius: 4px;
+  margin: 10px 0;
+  font-weight: 500;
+  display: inline-block;
+}
+
+.user-resale-tag {
+  color: #2f855a;
+  font-weight: 600;
+  background: #f0fff4;
+  padding: 4px 8px;
+  border-radius: 4px;
+  display: inline-block;
+  font-size: 13px;
+  margin-top: 5px;
+}
+
+/* Tracking Layout */
+.tracking-tab-layout {
+  display: grid;
+  grid-template-columns: 360px 1fr;
+  gap: 20px;
+  margin-top: 10px;
+  animation: fadeIn 0.5s ease-out;
+}
+
+@media (max-width: 900px) {
+  .tracking-tab-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+.user-tracking-map {
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+}
+
+/* Sidebar tracking card elements */
+.active-tracking-details {
+  margin-top: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  flex-grow: 1;
+  overflow: hidden;
+}
+
+.tracking-status-card {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  background: #f7fafc;
+  padding: 12px;
+  border-radius: 12px;
+  border: 1px solid #edf2f7;
+}
+
+.driver-avatar {
+  font-size: 24px;
+  background: white;
+  border-radius: 50%;
+  width: 45px;
+  height: 45px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+.tracking-status-card h4 {
+  margin: 0;
+  color: #2d3748;
+}
+
+.route-stats-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.r-stat {
+  background: #f8f9fa;
+  border: 1px solid #edf2f7;
+  border-radius: 8px;
+  padding: 10px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+}
+
+.r-stat span {
+  font-size: 10px;
+  text-transform: uppercase;
+  color: #a0aec0;
+  font-weight: bold;
+}
+
+.r-stat strong {
+  font-size: 16px;
+  color: #2d3748;
+  margin-top: 2px;
+}
+
+.route-sequence-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  overflow-y: auto;
+  flex-grow: 1;
+}
+
+.sequence-stop-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px;
+  background: #f8f9fa;
+  border: 1px solid #edf2f7;
+  border-radius: 8px;
+}
+
+.sequence-stop-item.user-stop {
+  border-color: #48bb78;
+  background: #f0fff4;
+}
+
+.stop-number {
+  background: #cbd5e0;
+  color: #4a5568;
+  font-weight: bold;
+  border-radius: 50%;
+  width: 22px;
+  height: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 11px;
+  flex-shrink: 0;
+}
+
+.sequence-stop-item.user-stop .stop-number {
+  background: #48bb78;
+  color: white;
+}
+
+.sequence-stop-item div strong {
+  font-size: 13px;
+  color: #2d3748;
+}
+
+.sequence-stop-item div p {
+  font-size: 10px;
+  color: #718096;
+}
+
+.no-route-alert {
+  background: rgba(118, 75, 162, 0.05);
+  border: 1px dashed rgba(118, 75, 162, 0.25);
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+  color: #4a5568;
+}
+
+.no-route-alert .subtext {
+  font-size: 11px;
+  color: #718096;
+  margin-top: 8px;
+  display: block;
+}
